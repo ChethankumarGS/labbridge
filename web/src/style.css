@@ -1,0 +1,10 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #f6f7f9; color: #1b1f24; }
+main { max-width: 860px; margin: 0 auto; padding: 24px; }
+section { background: #fff; border: 1px solid #dde1e6; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+textarea { width: 100%; font-family: ui-monospace, monospace; box-sizing: border-box; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #eceff3; }
+.row { cursor: pointer; }
+.row:hover { background: #f0f4ff; }
+.error { color: #b00020; }
+pre { background: #f0f2f5; padding: 8px; overflow: auto; }
